@@ -1,6 +1,5 @@
 # Descrição dos Casos de Uso
 
-## UC-01 - Realizar cadastro na plataforma
 <html>
     <body>
         <table>
