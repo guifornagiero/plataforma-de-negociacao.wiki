@@ -2,7 +2,18 @@
 
 ## UC-01 - Realizar cadastro na plataforma
 <html>
- <body>
-  <h1>Teste</h1>
- </body>
-<html>
+    <body>
+        <table>
+            <thead>
+                <td>x</td>
+                <td>y</td>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Identificação</td>
+                    <td>UC-01 - Cadastro</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
