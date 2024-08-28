@@ -1,6 +1,8 @@
 # Descrição dos Casos de Uso
 
 ## UC-01 - Realizar cadastro na plataforma
+
+teste
 -- | --
 Identificação | UC-01 - Realizar cadastro de usuário                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
  Função                   | Cadastrar usuário no sistema da corretora                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
