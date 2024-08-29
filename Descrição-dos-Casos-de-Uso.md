@@ -1,5 +1,3 @@
-# Descrição dos Casos de Uso
-
 ## UC-01 - Realizar cadastro de usuário
 | **Identificação**       | UC-01 - Realizar cadastro de usuário                              |
 |-------------------------|-------------------------------------------------------------------|
