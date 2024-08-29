@@ -1,12 +1,43 @@
 # Descrição dos Casos de Uso
 
 ## UC-01 - Realizar cadastro de usuário
-| Identificação       | UC-01 - Realizar cadastro de usuário                              |
-|---------------------|-------------------------------------------------------------------|
-| Função              | Cadastrar usuário no sistema da corretora                        |
-| Atores              | Usuário, Funcionário                                             |
-| Pré-condição        | Não possuir cadastro e ser maior de idade                        |
-| Pós-condição        | Enviar a solicitação de cadastro para um funcionário interno da corretora |
-| Fluxo principal     | > Usuário seleciona a opção de cadastro. <br> > Usuário preenche o formulário de cadastro com os dados de nome completo, data de nascimento, CPF, e-mail, telefone, RG, nacionalidade, sexo, PPE, ocupação profissional, endereço, patrimônio, renda mensal <span style="color:red">[FS001]</span> <br> > O sistema processa os dados, e envia para análise de um funcionário interno da corretora <br> > Redireciona para o UC-02 <br> > O sistema envia um e-mail informando a aprovação de cadastro, e com uma senha de primeiro acesso [FS002] |
-| Fluxo secundário [FS001] | > O sistema notifica o usuário caso possua algum campo em branco ou inválido. |
-| Fluxo secundário [FS002] | > O sistema envia um e-mail informando a reprovação do cadastro e o motivo, após análise dos dados enviados |
+| **Identificação**       | UC-01 - Realizar cadastro de usuário                              |
+|-------------------------|-------------------------------------------------------------------|
+| **Função**              | Cadastrar usuário no sistema da corretora                        |
+| **Atores**              | Usuário, Funcionário                                             |
+| **Pré-condição**        | Não possuir cadastro e ser maior de idade                        |
+| **Pós-condição**        | Enviar a solicitação de cadastro para um funcionário interno da corretora |
+| **Fluxo Principal**     | 1. Usuário seleciona a opção de cadastro. <br> 2. Usuário preenche o formulário de cadastro com os dados de nome completo, data de nascimento, CPF, e-mail, telefone, RG, nacionalidade, sexo, PPE, ocupação profissional, endereço, patrimônio e renda mensal. [FS001] <br> 3. O sistema processa os dados e envia para análise de um funcionário interno da corretora. <br> 4. Redireciona para o UC-02. <br> 5. O sistema envia um e-mail informando a aprovação de cadastro e com uma senha de primeiro acesso. [FS002] <br> 6. Usuário é redirecionado para a tela de nova senha, para cadastrar uma senha definitiva. <br> 7. O sistema confirma a nova senha cadastrada e redireciona o usuário para a página inicial da plataforma |
+| **Fluxo Secundário [FS001]** | O sistema notifica o usuário caso algum campo esteja em branco ou inválido. |
+| **Fluxo Secundário [FS002]** | O sistema envia um e-mail informando a reprovação do cadastro e o motivo, após análise dos dados enviados. |
+
+## UC-02 - Aprovar solicitação de cadastro
+| **Identificação** | UC-02 - Aprovar solicitação de cadastro |
+|-------------------|-----------------------------------------|
+| **Função**        | Aprovar a solicitação de cadastro vinda de um novo usuário |
+| **Atores**        | Funcionário |
+| **Pré-condição**  | Usuário ter preenchido o formulário de cadastro da corretora |
+| **Pós-condição**  | Usuário receber sua senha de primeiro acesso para acessar a plataforma |
+| **Fluxo Principal** | 1. O sistema envia um e-mail para o funcionário da corretora informando o novo cadastro <br> 2. Funcionário revisa os dados e documentos enviados pelo novo usuário <br> 3. Funcionário verifica a situação legal do usuário, através de órgãos oficiais do governo <br> 4. Funcionário aprova o cadastro do usuário [FS001] <br> 5. O sistema gera uma senha temporária para o primeiro acesso do usuário |
+| **Fluxo Secundário [FS001]** | 1. Funcionário reprova o cadastro do usuário, informando o motivo da reprovação <br> 2. O sistema notifica o usuário via e-mail da reprovação do seu cadastro |
+
+## UC-03 - Logar na plataforma
+| **Identificação**       | UC-03 - Logar na plataforma                              |
+|-------------------------|-----------------------------------------------------------|
+| **Função**              | Permitir que um usuário faça login na plataforma         |
+| **Atores**              | Usuário                                                    |
+| **Pré-condição**        | Usuário ter um cadastro ativo na plataforma               |
+| **Pós-condição**        | Usuário é autenticado e tem acesso à plataforma           |
+| **Fluxo Principal**     | 1. Usuário acessa a página de login. <br> 2. Usuário insere o e-mail e a senha. <br> 3. O sistema valida as credenciais. [FS001] <br> 4. O sistema autentica o usuário e redireciona para a página inicial da plataforma. |
+| **Fluxo Secundário [FS001]**    | 1. Se as credenciais estiverem incorretas, o sistema exibe uma mensagem de erro. <br> 2. O usuário tem a opção de tentar novamente. <br> 3. Após 5 tentativas de login inválidas, o sistema bloqueia o acesso do usuário. <br> 4. O sistema envia um e-mail ao usuário informando sobre o bloqueio de sua conta e instruções para desbloqueio. |
+
+## UC-04 - Recuperar senha por e-mail
+| **Identificação**       | UC-04 - Recuperar senha por e-mail                        |
+|-------------------------|------------------------------------------------------------|
+| **Função**              | Permitir que o usuário recupere a senha por e-mail         |
+| **Atores**              | Usuário                                                    |
+| **Pré-condição**        | Usuário ter um e-mail cadastrado na plataforma             |
+| **Pós-condição**        | Usuário recebe um e-mail com instruções para redefinir a senha |
+| **Fluxo Principal**     | 1. Usuário acessa a página de recuperação de senha. <br> 2. Usuário insere o e-mail cadastrado. <br> 3. O sistema valida o e-mail. <br> 4. O sistema envia um e-mail ao usuário com um link para redefinir a senha. <br> 5. Usuário clica no link e é redirecionado para a página de redefinição de senha. [FS001] <br> 6. Usuário define uma nova senha e confirma a alteração. <br> 7. O sistema atualiza a senha e confirma a alteração para o usuário. |
+| **Fluxo Secundário [FS001]**    | 1. Usuário clica no link de solicitação de redefinição de senha pela área de suporte. <br> 2. O sistema gera uma nova senha temporária para o usuário e envia pelo e-mail. <br> 3. Usuário acessa o sistema com a senha temporária e é redirecionado para a tela de nova senha. <br> 4. Usuário define uma nova senha e confirma a alteração. <br> 5. O sistema atualiza a senha e confirma a alteração para o usuário. |
+
