@@ -39,3 +39,20 @@
 | **Fluxo Principal**     | 1. Usuário acessa a página de recuperação de senha. <br> 2. Usuário insere o e-mail cadastrado. <br> 3. O sistema valida o e-mail. <br> 4. O sistema envia um e-mail ao usuário com um link para redefinir a senha. <br> 5. Usuário clica no link e é redirecionado para a página de redefinição de senha. [FS001] <br> 6. Usuário define uma nova senha e confirma a alteração. <br> 7. O sistema atualiza a senha e confirma a alteração para o usuário. |
 | **Fluxo Secundário [FS001]**    | 1. Usuário clica no link de solicitação de redefinição de senha pela área de suporte. <br> 2. O sistema gera uma nova senha temporária para o usuário e envia pelo e-mail. <br> 3. Usuário acessa o sistema com a senha temporária e é redirecionado para a tela de nova senha. <br> 4. Usuário define uma nova senha e confirma a alteração. <br> 5. O sistema atualiza a senha e confirma a alteração para o usuário. |
 
+## UC-05 - Alterar senha
+| **Identificação**     | UC-05 Alterar senha                                                             |
+|-------------------|---------------------------------------------------------------------------------|
+| **Função**        | Permite usuário alterar sua senha pela plataforma ou na área de suporte         |
+| **Atores**        | Usuário                                                                         |
+| **Pré-condição**  | Usuário estar cadastrado e logado na plataforma                                 |
+| **Pós-condição**  | Usuário poderá usar nova senha desejada                                         |
+| **Fluxo Principal** | 1. Usuário acessa a área de alterar senha da conta, em seu perfil.            |
+|                   | 2. Usuário clica na opção de alteração de senha, e é redirecionado para outra página. |
+|                   | 3. Usuário escolhe a opção para alterar senha por conta própria ou pelo suporte. [FS001]. |
+|                   | 4. Usuário insere sua senha antiga, e a senha nova duas vezes (ambas devem ser iguais). |
+|                   | 5. Usuário confirma a troca de senha.                                           |
+|                   | 6. Sistema processa a alteração e desloga o usuário da plataforma para logar de novo. |
+| **Fluxo Secundário [FS001]** | 1. Usuário seleciona troca de senha pela área de suporte.            |
+|                           | 2. Sistema redireciona ele para área de suporte, mostrando passo a passo como alterar a senha e seus requisitos. |
+|                           | 3. Usuário segue as instruções, e altera sua senha.                    |
+|                           | 4. Sistema retorna usuário para o aplicativo, podendo logar já com sua nova senha. |
