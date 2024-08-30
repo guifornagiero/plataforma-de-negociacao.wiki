@@ -48,3 +48,15 @@
 | **Pós-condição**  | Usuário poderá usar nova senha desejada                                         |
 | **Fluxo Principal** | 1. Usuário acessa a área de alterar senha da conta, em seu perfil.<br> 2. Usuário clica na opção de alteração de senha, e é redirecionado para outra página.<br> 3. Usuário escolhe a opção para alterar senha por conta própria ou pelo suporte. [FS001].<br> 4. Usuário insere sua senha antiga, e a senha nova duas vezes (ambas devem ser iguais). <br> 5. Usuário confirma a troca de senha.<br> 6. Sistema processa a alteração e desloga o usuário da plataforma para logar de novo.|
 | **Fluxo Secundário [FS001]** | 1. Usuário seleciona troca de senha pela área de suporte. <br> 2. Sistema redireciona ele para área de suporte, mostrando passo a passo como alterar a senha e seus requisitos. <br> 3. Usuário segue as instruções, e altera sua senha. <br> 4. Sistema retorna usuário para o aplicativo, podendo logar já com sua nova senha.|
+
+## UC-06 - Alterar dados cadastrais
+
+| **Identificação**     | UC-06 Alterar dados cadastrais                                                             |
+|-----------------------|-------------------------------------------------------------------------------------------|
+| **Função**            | Permite usuário alterar seus dados cadastrais na plataforma                                |
+| **Atores**            | Usuário                                                                                    |
+| **Pré-condição**      | Usuário estar cadastrado e logado na plataforma                                            |
+| **Pós-condição**      | Usuário alterará seu perfil de acordo com o dado cadastral modificado                      |
+| **Fluxo Principal**   | 1. Usuário acessa área de dados cadastrais em seu perfil.<br> 2. Usuário seleciona para editar os dados.<br> 3. Sistema abre o formulário de cadastro com as opções que podem ser alteradas.<br> 4. Usuário faz a alteração dos dados desejados. [FS001]<br> 5. Usuário insere sua senha e confirma. [F002]<br> 6. Sistema faz a modificação dos dados selecionados e manda um email confirmando a alteração.|
+| **Fluxo Secundário [FS001]** | 1. Usuário insere um dado cadastral inválido ou deixa campo em branco.<br> 2. Sistema sinaliza que o campo está preenchido incorretamente ou foi deixado em branco.<br> 3. Usuário preenche novamente os dados e retorna para o passo 4 no fluxo principal. |
+| **Fluxo Secundário [FS002]** | 1. Usuário insere a senha errada.<br> 2. Sistema notifica que a senha está incorreta, e pede para o usuário digitar novamente.<br> 3. Caso a senha esteja correta, usuário retorna para o passo 5 do fluxo principal. |
