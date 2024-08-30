@@ -60,3 +60,13 @@
 | **Fluxo Principal**   | 1. Usuário acessa área de dados cadastrais em seu perfil.<br> 2. Usuário seleciona para editar os dados.<br> 3. Sistema abre o formulário de cadastro com as opções que podem ser alteradas.<br> 4. Usuário faz a alteração dos dados desejados. [FS001]<br> 5. Usuário insere sua senha e confirma. [F002]<br> 6. Sistema faz a modificação dos dados selecionados e manda um email confirmando a alteração.|
 | **Fluxo Secundário [FS001]** | 1. Usuário insere um dado cadastral inválido ou deixa campo em branco.<br> 2. Sistema sinaliza que o campo está preenchido incorretamente ou foi deixado em branco.<br> 3. Usuário preenche novamente os dados e retorna para o passo 4 no fluxo principal. |
 | **Fluxo Secundário [FS002]** | 1. Usuário insere a senha errada.<br> 2. Sistema notifica que a senha está incorreta, e pede para o usuário digitar novamente.<br> 3. Caso a senha esteja correta, usuário retorna para o passo 5 do fluxo principal. |
+
+## UC-07 - Enviar ordem de compra (OC)
+| **Identificação**     | UC-07 Enviar ordem de compra (OC)                                                            |
+|-----------------------|-----------------------------------------------------------------------------------------|
+| **Função**            | Permite usuário criar e enviar ordem de compras                                          |
+| **Atores**            | Usuário                                                                                  |
+| **Pré-condição**      | Usuário selecionar fundo imobiliário/ação para enviar OC                                 |
+| **Pós-condição**      | Usuário tem uma OC de acordo com sua escolha                                             |
+| **Fluxo Principal**   | 1. Usuário escolhe algum fundo/ação para criar e enviar uma ordem de compra.<br> 2. Sistema analisa a OC e registra ela na plataforma. [FS001]<br> 3. Usuário agora possui uma OC registrada, entrando na fila junto de outras OC's do produto escolhido.<br> 4. Sistema emite sinal quando OC for executado de acordo com o valor e quantidade escolhida. |
+| **Fluxo Secundário [FS001]** | 1. Sistema recusa ordem de compra (mercado fechado ou data incorreta).<br> 2. Sistema notifica usuário que OC foi recusada.<br> 3. Usuário pode alterar essa OC ou cancelar e criar outra (volta para o passo 1 do fluxo principal). |
