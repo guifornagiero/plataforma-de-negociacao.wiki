@@ -5,4 +5,4 @@
 ![use_cases_oc](https://github.com/user-attachments/assets/3119f65c-33c0-42f9-8742-0314a3ab3996)
 
 ## Ordem de venda (OV)
-![use_cases_ov](https://github.com/user-attachments/assets/010b9a6a-58d9-415d-b1af-aa7aa030c046)
+![use_cases_ov (1)](https://github.com/user-attachments/assets/2515510b-002b-4446-92a8-98decd326e58)
