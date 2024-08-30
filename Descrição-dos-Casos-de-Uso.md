@@ -46,7 +46,7 @@
 | **Atores**        | Usuário                                                                         |
 | **Pré-condição**  | Usuário estar cadastrado e logado na plataforma                                 |
 | **Pós-condição**  | Usuário poderá usar nova senha desejada                                         |
-| **Fluxo Principal** | 1. Usuário acessa a área de alterar senha da conta, em seu perfil.<br> 2. Usuário clica na opção de alteração de senha, e é redirecionado para outra página.<br> 3. Usuário escolhe a opção para alterar senha por conta própria ou pelo suporte. [FS001].<br> 4. Usuário insere sua senha antiga, e a senha nova duas vezes (ambas devem ser iguais). <br> 5. Usuário confirma a troca de senha.<br> 6. Sistema processa a alteração e desloga o usuário da plataforma para logar de novo.|
+| **Fluxo Principal** | 1. Usuário acessa a área de alterar senha da conta, em seu perfil.<br> 2. Usuário clica na opção de alteração de senha, e é redirecionado para outra página.<br> 3. Usuário escolhe a opção para alterar senha por conta própria ou pelo suporte. [FS001]<br> 4. Usuário insere sua senha antiga, e a senha nova duas vezes (ambas devem ser iguais). <br> 5. Usuário confirma a troca de senha.<br> 6. Sistema processa a alteração e desloga o usuário da plataforma para logar de novo.|
 | **Fluxo Secundário [FS001]** | 1. Usuário seleciona troca de senha pela área de suporte. <br> 2. Sistema redireciona ele para área de suporte, mostrando passo a passo como alterar a senha e seus requisitos. <br> 3. Usuário segue as instruções, e altera sua senha. <br> 4. Sistema retorna usuário para o aplicativo, podendo logar já com sua nova senha.|
 
 ## UC-06 - Alterar dados cadastrais
