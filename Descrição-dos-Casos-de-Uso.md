@@ -93,3 +93,13 @@ Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opç�
 Fluxos Alternativos | FA1 - Nenhuma Ordem de Compra Encontrada:- Se o usuário não tiver enviado nenhuma ordem de compra, o sistema informa que não há ordens disponíveis para consulta.
 Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a consulta, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
+## Modificar Ordem de Compra
+Identificação | Modificar Ordem de Compra
+-- | --
+Objetivo | Permitir que o usuário modifique uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
+Ator(es) | - Usuário (Investidor)
+Pré-condições | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar no status que permita modificações (por exemplo, pendente ou em espera).
+Pós-condições | - A ordem de compra é atualizada com os novos parâmetros definidos pelo usuário.
+Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de modificar uma ordem de compra no sistema. 2. O sistema exibe uma lista de todas as ordens de compra que podem ser modificadas. 3. O usuário seleciona a ordem de compra que deseja modificar. 4. O sistema exibe os detalhes da ordem selecionada, permitindo que o usuário altere parâmetros como quantidade, preço, ou tipo de ordem. 5. O usuário faz as alterações desejadas e confirma a modificação. 6. O sistema valida as novas informações e, se estiverem corretas, atualiza a ordem de compra com os novos dados. 7. O sistema informa ao usuário que a modificação foi realizada com sucesso.
+Fluxos Alternativos | FA1 - Ordem Não Pode ser Modificada:- Se o usuário tentar modificar uma ordem que já foi executada ou que está em um status que não permite modificações, o sistema informa que a alteração não é permitida. FA2 - Modificação Rejeitada:- Se as novas informações fornecidas pelo usuário não forem válidas (por exemplo, preço fora do limite permitido), o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.
+Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de modificação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
