@@ -69,7 +69,7 @@
 | **Pré-condição**      | Usuário selecionar fundo imobiliário/ação para enviar OC                                 |
 | **Pós-condição**      | Usuário tem uma OC de acordo com sua escolha                                             |
 | **Fluxo Principal**   | 1. Usuário escolhe algum fundo/ação para criar e enviar uma ordem de compra.<br> 2. Sistema analisa a OC e registra ela na plataforma. [FS001]<br> 3. Usuário agora possui uma OC registrada, entrando na fila junto de outras OC's do ativo escolhido.<br> 4. Sistema emite sinal quando OC for executado de acordo com o valor e quantidade escolhida. |
-| **Fluxo Secundário [FS001]** | 1. Sistema recusa ordem de compra (mercado fechado ou data incorreta).<br> 2. Sistema notifica usuário que OC foi recusada.<br> 3. Usuário pode alterar essa OC (vai para UC-09) ou cancelar e criar outra (volta para o passo 1 do fluxo principal). |
+| **Fluxo Secundário [FS001]** | 1. Sistema recusa ordem de compra (mercado fechado ou data incorreta).<br> 2. Sistema notifica usuário que OC foi recusada.<br> 3. Usuário pode alterar essa OC (vai para UC-09) ou cancelar (vai para UC-10). |
 
 ## UC-08 Enviar OC com Gatilho
 Identificação | UC-08 Enviar OC com Gatilho
