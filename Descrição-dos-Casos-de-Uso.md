@@ -115,4 +115,15 @@ Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opç�
 Fluxos Alternativos | FA1 - Ordem Não Pode ser Cancelada:- Se o usuário tentar cancelar uma ordem que já foi executada ou que está em um status que não permite cancelamento, o sistema informa que o cancelamento não é permitido.
 Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de cancelamento, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
+## UC-11 - Enviar ordem de venda (OV)
+
+| **Identificação**         | UC-11 Enviar ordem de venda (OV)                                                        |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Função**                | Permite ao usuário criar e enviar uma ordem de venda de ativos (fundos imobiliários, ações) |
+| **Atores**                | Usuário                                                                                  |
+| **Pré-condição**          | Usuário deve estar autenticado e possuir ativos disponíveis para venda na lista.      |
+| **Pós-condição**          | Uma ordem de venda (OV) é criada e enviada para o mercado, aguardando execução.          |
+| **Fluxo Principal**       | 1. Usuário acessa sua lista e seleciona o ativo que deseja vender.<br>2. Usuário escolhe a quantidade de ativos e define o preço desejado para a venda.<br>3. Usuário revisa e confirma os detalhes da OV.<br>4. Sistema verifica a disponibilidade dos ativos e a validade da OV (mercado aberto, data correta, etc.).<br>5. Sistema registra a OV e a coloca na fila de execução do mercado. [FS001]<br>6. Sistema emite uma notificação ao usuário quando a OV for efetivada. |
+| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que o mercado está fechado ou que os dados fornecidos estão incorretos.<br>2. Sistema notifica o usuário sobre o problema e sugere correções.<br>3. Usuário pode alterar OV (vai para UC-14) ou cancelar (vai para UC-15). |
+
 
