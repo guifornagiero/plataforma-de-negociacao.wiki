@@ -83,7 +83,7 @@ Fluxo Secundario | FA1 - Condição do Gatilho não é Atingida:- Se o preço da
 Fluxo Secundario | - E1: Se houver uma falha na comunicação com a API da B3 durante o monitoramento da ação, o sistema deve tentar novamente e notificar o usuário em caso de persistência do erro. <br> - E2: Se a ação for suspensa pela B3 ou houver algum impedimento para negociação, o sistema deve cancelar a ordem de compra e notificar o usuário.
 
 ## Consultar Ordem de Compra
-Nome do Caso de Uso | Consultar Ordem de Compra
+Identificação | Consultar Ordem de Compra
 -- | --
 Objetivo | Permitir que o usuário consulte o status e os detalhes de suas ordens de compra de ações no sistema.
 Ator(es) | - Usuário (Investidor)
