@@ -126,4 +126,51 @@ Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro
 | **Fluxo Principal**       | 1. Usuário acessa sua lista e seleciona o ativo que deseja vender.<br>2. Usuário escolhe a quantidade de ativos e define o preço desejado para a venda.<br>3. Usuário revisa e confirma os detalhes da OV.<br>4. Sistema verifica a disponibilidade dos ativos e a validade da OV (mercado aberto, data correta, etc.).<br>5. Sistema registra a OV e a coloca na fila de execução do mercado. [FS001]<br>6. Sistema emite uma notificação ao usuário quando a OV for efetivada. |
 | **Fluxo Alternativo [FS001]** | 1. Sistema identifica que o mercado está fechado ou que os dados fornecidos estão incorretos.<br>2. Sistema notifica o usuário sobre o problema e sugere correções.<br>3. Usuário pode alterar OV (vai para UC-14) ou cancelar (vai para UC-15). |
 
+## UC-12 - Enviar ordem de venda com gatilho (OV com Gatilho)
+
+| **Identificação**         | UC-12 Enviar ordem de venda com gatilho (OV com Gatilho)                                |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Função**                | Permite ao usuário criar e enviar uma ordem de venda de ativos com gatilho. |
+| **Atores**                | Usuário                                                                                  |
+| **Pré-condição**          | Usuário deve estar autenticado, possuir ativos disponíveis para venda na lista e definir os parâmetros do gatilho. |
+| **Pós-condição**          | Uma ordem de venda com gatilho é criada e monitorada pelo sistema até o disparo ou expiração do gatilho. |
+| **Fluxo Principal**       | 1. Usuário acessa sua lista e seleciona o ativo que deseja vender.<br>2. Usuário define o tipo de gatilho (ex.: stop loss, stop gain) e estabelece os parâmetros (ex.: preço de disparo, preço de venda).<br>3. Usuário revisa e confirma os detalhes da OV com gatilho.<br>4. Sistema valida os parâmetros do gatilho e verifica a disponibilidade dos ativos.<br>5. Sistema registra a OV com gatilho e começa a monitorar as condições do mercado para disparo do gatilho. [FS001]<br>6. Sistema executa a OV automaticamente quando as condições do gatilho são atingidas, ou notifica o usuário se a OV expirar sem execução. |
+| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que os parâmetros do gatilho são inválidos (ex.: preço de disparo maior que o preço de venda, mercado fechado, etc.).<br>2. Sistema notifica o usuário sobre o problema e sugere correções.<br>3. Usuário pode alterar OV (vai para UC-14) ou cancelar (vai para UC-15). |
+
+## UC-13 - Consultar Ordem de Venda (OV)
+
+| **Identificação**         | UC-13 Consultar Ordem de Venda (OV)                                                    |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Função**                | Permite ao usuário visualizar os detalhes de suas ordens de venda ativas, pendentes, executadas ou canceladas. |
+| **Atores**                | Usuário                                                                                  |
+| **Pré-condição**          | Usuário deve estar autenticado e possuir ordens de venda no histórico ou ativas.         |
+| **Pós-condição**          | Detalhes das ordens de venda são exibidos para o usuário.                                |
+| **Fluxo Principal**       | 1. Usuário acessa a seção de ordens no sistema.<br>2. Sistema exibe uma lista de todas as ordens de venda associadas ao usuário, categorizadas por status (ativas, pendentes, executadas, canceladas).<br>3. Usuário seleciona uma ordem de venda específica para ver os detalhes.<br>4. Sistema exibe as informações detalhadas da OV, incluindo ativo, quantidade, preço, status e data. |
+| **Fluxo Alternativo [FS001]** | 1. Se o usuário não possui ordens de venda, o sistema exibe uma mensagem informando que não há ordens disponíveis para consulta. |
+
+## UC-14 - Modificar Ordem de Venda (OV)
+
+| **Identificação**         | UC-14 Modificar Ordem de Venda (OV)                                                     |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Função**                | Permite ao usuário modificar os parâmetros de uma ordem de venda ativa ou pendente.     |
+| **Atores**                | Usuário                                                                                  |
+| **Pré-condição**          | Usuário deve estar autenticado e possuir uma ordem de venda ativa ou pendente que permita modificações. |
+| **Pós-condição**          | A ordem de venda é modificada e atualizada no sistema.                                   |
+| **Fluxo Principal**       | 1. Usuário acessa a lista de ordens de venda ativas ou pendentes.<br>2. Usuário seleciona a OV que deseja modificar.<br>3. Sistema exibe os detalhes atuais da OV e opções para modificação (ex.: preço, quantidade, data de validade).<br>4. Usuário faz as alterações desejadas e confirma a modificação.<br>5. Sistema valida as alterações e atualiza a OV no mercado, mantendo o usuário informado sobre o sucesso da operação. |
+| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que a OV não pode ser modificada (ex.: já foi parcialmente executada ou o mercado está fechado).<br>2. Sistema notifica o usuário sobre a impossibilidade de modificação, permitindo que ele cancele a OV (vai para UC-15) ou mantenha as configurações atuais. |
+
+## UC-15 - Cancelar Ordem de Venda (OV)
+
+| **Identificação**         | UC-15 Cancelar Ordem de Venda (OV)                                                      |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Função**                | Permite ao usuário cancelar uma ordem de venda ativa ou pendente.                       |
+| **Atores**                | Usuário                                                                                  |
+| **Pré-condição**          | Usuário deve estar autenticado e possuir uma ordem de venda ativa ou pendente que permita cancelamento. |
+| **Pós-condição**          | A ordem de venda é cancelada e removida da fila de execução no mercado.                  |
+| **Fluxo Principal**       | 1. Usuário acessa a lista de ordens de venda ativas ou pendentes.<br>2. Usuário seleciona a OV que deseja cancelar.<br>3. Sistema exibe um aviso de confirmação, destacando as consequências do cancelamento.<br>4. Usuário confirma o cancelamento.<br>5. Sistema remove a OV da fila de execução e notifica o usuário sobre o sucesso da operação. |
+| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que a OV não pode ser cancelada (ex.: já foi totalmente executada).<br>2. Sistema notifica o usuário sobre a impossibilidade de cancelamento e exibe as opções disponíveis (ex.: visualizar detalhes ou histórico da OV). |
+
+
+
+
 
