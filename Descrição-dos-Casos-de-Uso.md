@@ -168,7 +168,7 @@ Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro
 | **Pré-condição**          | Usuário deve estar autenticado e possuir uma ordem de venda ativa ou pendente que permita cancelamento. |
 | **Pós-condição**          | A ordem de venda é cancelada e removida da fila de execução no mercado.                  |
 | **Fluxo Principal**       | 1. Usuário acessa a lista de ordens de venda ativas ou pendentes.<br>2. Usuário seleciona a OV que deseja cancelar.<br>3. Sistema exibe um aviso de confirmação, destacando as consequências do cancelamento.<br>4. Usuário confirma o cancelamento.<br>5. Sistema remove a OV da fila de execução e notifica o usuário sobre o sucesso da operação. |
-| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que a OV não pode ser cancelada (ex.: já foi totalmente executada).<br>2. Sistema notifica o usuário sobre a impossibilidade de cancelamento e exibe as opções disponíveis (ex.: visualizar detalhes ou histórico da OV). |
+| **Fluxo Alternativo [FS001]** | 1. Sistema identifica que a OV não pode ser cancelada.<br>2. Sistema notifica o usuário sobre a impossibilidade de cancelamento e exibe as opções disponíveis. |
 
 
 
