@@ -227,5 +227,14 @@
 **Fluxo Secundário [FS001]** | FS001 - Algum parametro não preenchido:- Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
 **Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar o alerta de cotação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
+**Identificação** | UC-24 - Simular Opção de Negócio
+-- | --
+**Função** | Permitir que o usuário simule uma operação de compra ou venda de ações, visualizando os resultados hipotéticos antes de realizar a transação real.
+**Atores** | - Usuário (Investidor)
+**Pré-condição** | - O usuário deve estar autenticado no sistema.
+**Pós-condição** | - O usuário obtém uma visão hipotética dos resultados da transação simulada, podendo tomar decisões mais informadas sobre a operação real.
+**Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção para simular uma operação de compra ou venda de ações no sistema. <br>2. O sistema exibe um formulário onde o usuário pode definir os parâmetros da simulação, como a quantidade de ações, o preço desejado, e o tipo de operação (compra ou venda). <br>3. O usuário preenche as informações necessárias e inicia a simulação. <br>4. O sistema processa a simulação e exibe os resultados, incluindo o impacto potencial no saldo do usuário, os custos associados (como taxas de corretagem), e a posição da carteira após a transação. <br>5. O usuário analisa os resultados da simulação e decide se deseja realizar a operação real com base nas informações obtidas.
+**Fluxo Secundário [FS001]** | FS001 - Parâmetros Inválidos:- Se os parâmetros fornecidos pelo usuário não forem válidos ou não puderem ser simulados (por exemplo, quantidade de ações superior à disponível na conta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as informações.
+**Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao processar a simulação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 
