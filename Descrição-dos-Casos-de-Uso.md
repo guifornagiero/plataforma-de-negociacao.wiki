@@ -94,24 +94,24 @@ Fluxo Secundario [FS001] | FA1 - Condição do Gatilho não é Atingida:- Se o p
 **Fluxo Alternativo[FS002]** | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a consulta, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-09 - Modificar Ordem de Compra
-Identificação | Modificar Ordem de Compra
+**Identificação** | Modificar Ordem de Compra
 -- | --
-Objetivo | Permitir que o usuário modifique uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
+**Função** | Permitir que o usuário modifique uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
 Ator(es) | - Usuário (Investidor)
-Pré-condições | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar no status que permita modificações (por exemplo, pendente ou em espera).
-Pós-condições | - A ordem de compra é atualizada com os novos parâmetros definidos pelo usuário.
-Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de modificar uma ordem de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que podem ser modificadas.<br>3. O usuário seleciona a ordem de compra que deseja modificar.<br>4. O sistema exibe os detalhes da ordem selecionada, permitindo que o usuário altere parâmetros como quantidade, preço, ou tipo de ordem.<br>5. O usuário faz as alterações desejadas e confirma a modificação.<br>6. O sistema valida as novas informações e, se estiverem corretas, atualiza a ordem de compra com os novos dados.<br>7. O sistema informa ao usuário que a modificação foi realizada com sucesso.
-Fluxos Alternativos | FA1 - Ordem Não Pode ser Modificada:- Se o usuário tentar modificar uma ordem que já foi executada ou que está em um status que não permite modificações, o sistema informa que a alteração não é permitida.<br>FA2 - Modificação Rejeitada:- Se as novas informações fornecidas pelo usuário não forem válidas (por exemplo, preço fora do limite permitido), o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.
-Exceções | E1 - Erro de Comunicação com a Base de Dados:<br>- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de modificação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar no status que permita modificações (por exemplo, pendente ou em espera).
+**Pós-condição** | - A ordem de compra é atualizada com os novos parâmetros definidos pelo usuário.
+**Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção de modificar uma ordem de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que podem ser modificadas.<br>3. O usuário seleciona a ordem de compra que deseja modificar.<br>4. O sistema exibe os detalhes da ordem selecionada, permitindo que o usuário altere parâmetros como quantidade, preço, ou tipo de ordem.<br>5. O usuário faz as alterações desejadas e confirma a modificação.<br>6. O sistema valida as novas informações e, se estiverem corretas, atualiza a ordem de compra com os novos dados.<br>7. O sistema informa ao usuário que a modificação foi realizada com sucesso.
+**Fluxo Secundário** | FA1 - Ordem Não Pode ser Modificada:- Se o usuário tentar modificar uma ordem que já foi executada ou que está em um status que não permite modificações, o sistema informa que a alteração não é permitida.<br>FA2 - Modificação Rejeitada:- Se as novas informações fornecidas pelo usuário não forem válidas (por exemplo, preço fora do limite permitido), o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.
+**Fluxo Secundário** | E1 - Erro de Comunicação com a Base de Dados:<br>- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de modificação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-10 - Cancelar Ordem de Compra
-Identificação | Cancelar Ordem de Compra
+**Identificação** | Cancelar Ordem de Compra
 -- | --
-Objetivo | Permitir que o usuário cancele uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
+**Função** | Permitir que o usuário cancele uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
 Ator(es) | - Usuário (Investidor)
-Pré-condições | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar em um status que permita cancelamento (por exemplo, pendente ou em espera).
-Pós-condições | - A ordem de compra é cancelada e não será mais executada.<br> - O status da ordem é atualizado para "Cancelada" no sistema.
-Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de cancelar uma ordem de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que podem ser canceladas.<br>3. O usuário seleciona a ordem de compra que deseja cancelar.<br>4. O sistema exibe os detalhes da ordem selecionada e solicita a confirmação do cancelamento.<br>5. O usuário confirma o cancelamento da ordem.<br>6. O sistema valida a solicitação e, se estiver correta, cancela a ordem de compra.<br>7. O sistema atualiza o status da ordem para "Cancelada" e informa ao usuário que o cancelamento foi realizado com sucesso.
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar em um status que permita cancelamento (por exemplo, pendente ou em espera).
+**Pós-condição** | - A ordem de compra é cancelada e não será mais executada.<br> - O status da ordem é atualizado para "Cancelada" no sistema.
+**Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção de cancelar uma ordem de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que podem ser canceladas.<br>3. O usuário seleciona a ordem de compra que deseja cancelar.<br>4. O sistema exibe os detalhes da ordem selecionada e solicita a confirmação do cancelamento.<br>5. O usuário confirma o cancelamento da ordem.<br>6. O sistema valida a solicitação e, se estiver correta, cancela a ordem de compra.<br>7. O sistema atualiza o status da ordem para "Cancelada" e informa ao usuário que o cancelamento foi realizado com sucesso.
 Fluxo Secundário [FS001]| FA1 - Ordem Não Pode ser Cancelada:- Se o usuário tentar cancelar uma ordem que já foi executada ou que está em um status que não permite cancelamento, o sistema informa que o cancelamento não é permitido.
 Fluxo Secundário [FS002]| E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de cancelamento, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
