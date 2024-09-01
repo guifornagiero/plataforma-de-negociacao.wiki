@@ -227,6 +227,7 @@
 **Fluxo Secundário [FS001]** | FS001 - Algum parametro não preenchido:- Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
 **Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar o alerta de cotação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
+## UC-24 - Simular Opção de Negócio
 **Identificação** | UC-24 - Simular Opção de Negócio
 -- | --
 **Função** | Permitir que o usuário simule uma operação de compra ou venda de ações, visualizando os resultados hipotéticos antes de realizar a transação real.
@@ -236,5 +237,18 @@
 **Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção para simular uma operação de compra ou venda de ações no sistema. <br>2. O sistema exibe um formulário onde o usuário pode definir os parâmetros da simulação, como a quantidade de ações, o preço desejado, e o tipo de operação (compra ou venda). <br>3. O usuário preenche as informações necessárias e inicia a simulação. <br>4. O sistema processa a simulação e exibe os resultados, incluindo o impacto potencial no saldo do usuário, os custos associados (como taxas de corretagem), e a posição da carteira após a transação. <br>5. O usuário analisa os resultados da simulação e decide se deseja realizar a operação real com base nas informações obtidas.
 **Fluxo Secundário [FS001]** | FS001 - Parâmetros Inválidos:- Se os parâmetros fornecidos pelo usuário não forem válidos ou não puderem ser simulados (por exemplo, quantidade de ações superior à disponível na conta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as informações.
 **Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao processar a simulação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+
+
+## UC-25 - Alertar sobre o Mercado Fracionário
+**Identificação** | UC-25 - Alertar sobre o Mercado Fracionário
+-- | --
+**Função** | Notificar o usuário quando ele estiver negociando ações no mercado fracionário, alertando-o sobre as possíveis implicações e características desse tipo de mercado.
+**Atores** | - Usuário (Investidor)
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve estar realizando uma operação de compra ou venda de ações.
+**Pós-condição** | - O usuário é informado sobre a negociação no mercado fracionário e pode revisar ou confirmar a operação.
+**Fluxo Principal** | 1. O usuário inicia uma operação de compra ou venda de ações no sistema. <br>2. O sistema verifica se a quantidade de ações envolvidas na transação corresponde ao mercado fracionário (quantidade inferior a 100 ações). <br>3. Se a transação for identificada como fracionária, o sistema exibe uma notificação alertando o usuário sobre as características do mercado fracionário, como menor liquidez e maior volatilidade. <br>4. O usuário revisa o alerta e decide se deseja continuar com a transação ou ajustar a quantidade de ações para evitar o mercado fracionário. <br>5. O sistema prossegue com a operação conforme a decisão do usuário.
+**Fluxo Secundário [FS001]** | FS001 - Quantidade Ajustada para Lote Padrão:- Se o usuário ajustar a quantidade de ações para um lote padrão (múltiplo de 100), o sistema prossegue com a operação sem exibir o alerta.
+**Fluxo Secundário [FS002]** | FS002 - Erro na Verificação da Quantidade:- Se ocorrer um erro ao verificar a quantidade de ações durante a operação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+
 
 
