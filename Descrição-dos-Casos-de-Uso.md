@@ -201,7 +201,7 @@
 **Atores** | - Usuário (Investidor)
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve possuir uma carteira de ações com ao menos uma ação.
 **Pós-condição** | - As informações detalhadas sobre a ação selecionada são exibidas para o usuário.
-**Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário seleciona uma ação específica dentro da sua carteira para visualizar detalhes. <br>3. O sistema recupera e exibe as informações detalhadas sobre a ação, incluindo o valor atual, histórico de preço, variações do dia, volume de negociação, e outras métricas relevantes.
+**Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário seleciona uma ação específica dentro da sua carteira para visualizar detalhes. <br>3. O sistema recupera e exibe as informações detalhadas sobre a ação, incluindo o valor atual, histórico de preço, variações do dia, volume de negociação, permitir realizar ordens de compra e ordens de venda e outras métricas relevantes.
 **Fluxo Secundário** | FS001 - Ação Não Encontrada:- Se a ação selecionada não puder ser encontrada ou houve algum erro na recuperação dos dados, o sistema exibe uma mensagem de erro e retorna à visualização da carteira.
 **Fluxo Secundário** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a recuperação das informações da ação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
