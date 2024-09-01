@@ -224,7 +224,7 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve estar visualizando os detalhes de uma ação específica.
 **Pós-condição** | - Um alerta de cotação é configurado e será enviado ao usuário quando a condição definida for atingida.
 **Fluxo Principal** | 1. O caso de uso "Visualizar Ação" é executado. <br>2. O usuário seleciona a opção para configurar um alerta de cotação para a ação visualizada. <br>3. O sistema exibe um formulário onde o usuário pode definir os parâmetros do alerta, como o preço-alvo, variação percentual, ou outro critério relevante. <br>4. O usuário escolhe o método de notificação (e-mail ou SMS) e confirma a configuração do alerta. <br>5. O sistema salva o alerta e informa o usuário de que a configuração foi concluída com sucesso.
-**Fluxo Secundário [FS001]** | FS001 - Algum parametro náo preenchido:- Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
+**Fluxo Secundário [FS001]** | FS001 - Algum parametro não preenchido:- Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
 **Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar o alerta de cotação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 
