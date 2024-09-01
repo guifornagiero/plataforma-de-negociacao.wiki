@@ -202,15 +202,8 @@
 | **Atores**                    | Usuário                                                                                |
 | **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
 | **Pós-condição**              | As ações do usuário são reorganizadas                                                   |
-| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                          |
-|                               | 2. O sistema exibe a lista de ações do usuário.                                        |
-|                               | 3. O usuário seleciona a seção de grupos na carteira.                                  |
-|                               | 4. O usuário acessa um de seus grupos.                                                 |
-|                               | 5. O usuário seleciona a opção de adicionar ações ao grupo.                            |
-|                               | 6. O sistema retorna a lista de ações do usuário com uma caixa de checagem ao lado do nome de cada uma, permitindo selecionar quais irão fazer parte do grupo. |
-|                               | 7. O usuário seleciona quais ações ele quer que façam parte do grupo.                  |
-| **Fluxo Secundário [FS001]**  | 1. Sistema identifica que o usuário não possui nenhuma ação.                           |
-|                               | 2. Sistema informa que a carteira está vazia.                                          |
+| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                       <br>2. O sistema exibe a lista de ações do usuário.<br>3. O usuário seleciona a seção de grupos na carteira.<br>4. O usuário acessa um de seus grupos.<br>5. O usuário seleciona a opção de adicionar ações ao grupo.<br>6. O sistema retorna a lista de ações do usuário com uma caixa de checagem ao lado do nome de cada uma, permitindo selecionar quais irão fazer parte do grupo.<br>7. O usuário seleciona quais ações ele quer que façam parte do grupo.                  |
+| **Fluxo Secundário [FS001]**  | 1. Sistema identifica que o usuário não possui nenhuma ação.                         <br>2. Sistema informa que a carteira está vazia.                                          |
 
 ## UC-18 - Criar grupo de ações
 
