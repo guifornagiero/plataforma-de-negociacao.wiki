@@ -193,3 +193,14 @@
 | **Pós-condição**              | O usuário visualiza o status de suas ações, bem como as informações sobre cada uma.                                                                                                                                                                                                                                                                              |
 | **Fluxo Principal**           | 1. Usuário seleciona a opção de acessar a carteira.<br>2. O sistema exibe uma lista de todas ações associadas ao usuário.<br>3. O usuário seleciona uma ação de seu interesse para visualizar mais detalhes.<br>4. O sistema apresenta os detalhes completos da ação, como nome da ação (nome da empresa), quantidade, preço médio de compra (valor pago ao longo de várias compras), cotação atual, valor total investido, e a data da ultima transação.<br>5. O usuário verifica as informações e pode retornar à pagina inicial da carteira. |
 | **Fluxo Alternativo [FS001]** | 1. Sistema identifica que o usuário não possui nenhuma ação. <br>2. Sistema informa que a carteira está vazia.                                                                                                                                                                                       |
+
+## UC-21 - Visualizar Ação
+**Identificação** | UC-21 - Visualizar Ação
+-- | --
+**Função** | Permitir que o usuário visualize informações detalhadas sobre uma ação específica presente em sua carteira.
+**Atores** | - Usuário (Investidor)
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve possuir uma carteira de ações com ao menos uma ação.
+**Pós-condição** | - As informações detalhadas sobre a ação selecionada são exibidas para o usuário.
+**Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. 2. O usuário seleciona uma ação específica dentro da sua carteira para visualizar detalhes. 3. O sistema recupera e exibe as informações detalhadas sobre a ação, incluindo o valor atual, histórico de preço, variações do dia, volume de negociação, e outras métricas relevantes.
+**Fluxo Secundário** | FS001 - Ação Não Encontrada:- Se a ação selecionada não puder ser encontrada ou houve algum erro na recuperação dos dados, o sistema exibe uma mensagem de erro e retorna à visualização da carteira.
+**Fluxo Secundário** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a recuperação das informações da ação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
