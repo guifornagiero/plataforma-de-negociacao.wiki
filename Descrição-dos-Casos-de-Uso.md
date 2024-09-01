@@ -204,3 +204,16 @@
 **Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário seleciona uma ação específica dentro da sua carteira para visualizar detalhes. <br>3. O sistema recupera e exibe as informações detalhadas sobre a ação, incluindo o valor atual, histórico de preço, variações do dia, volume de negociação, e outras métricas relevantes.
 **Fluxo Secundário** | FS001 - Ação Não Encontrada:- Se a ação selecionada não puder ser encontrada ou houve algum erro na recuperação dos dados, o sistema exibe uma mensagem de erro e retorna à visualização da carteira.
 **Fluxo Secundário** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a recuperação das informações da ação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+
+## UC-22 - Personalizar Visualização das Cotações
+**Identificação** | UC-22 - Personalizar Visualização das Cotações
+-- | --
+**Função** | Permitir que o usuário personalize a forma como as cotações das ações são exibidas na visualização da carteira.
+**Atores** | - Usuário (Investidor)
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve possuir uma carteira de ações.
+**Pós-condição** | - As preferências de visualização das cotações são salvas e aplicadas na visualização da carteira de ações.
+**Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário acessa a opção para personalizar a visualização das cotações das ações. <br>3. O sistema exibe as opções de personalização, como tipo de gráfico, ordem de exibição das ações, e informações detalhadas a serem mostradas (ex.: preço atual, variação percentual, volume de negociação, etc.). <br>4. O usuário seleciona suas preferências e confirma as alterações. <br>5. O sistema salva as preferências de visualização do usuário. <br>6. A visualização da carteira é atualizada conforme as preferências personalizadas.
+**Fluxo Secundário [FS001]** | FS001 - Preferências Inválidas:- Se as preferências selecionadas pelo usuário não forem válidas ou não puderem ser aplicadas (por exemplo, uma combinação de opções que o sistema não suporta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as opções.
+**Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar as preferências de visualização, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+
+
