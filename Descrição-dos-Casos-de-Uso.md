@@ -194,6 +194,83 @@
 | **Fluxo Principal**           | 1. Usuário seleciona a opção de acessar a carteira.<br>2. O sistema exibe uma lista de todas ações associadas ao usuário.<br>3. O usuário seleciona uma ação de seu interesse para visualizar mais detalhes.<br>4. O sistema apresenta os detalhes completos da ação, como nome da ação (nome da empresa), quantidade, preço médio de compra (valor pago ao longo de várias compras), cotação atual, valor total investido, e a data da ultima transação.<br>5. O usuário verifica as informações e pode retornar à pagina inicial da carteira. |
 | **Fluxo Alternativo [FS001]** | 1. Sistema identifica que o usuário não possui nenhuma ação. <br>2. Sistema informa que a carteira está vazia.                                                                                                                                                                                       |
 
+## UC-17 - Agrupar ações
+
+| **Identificação**             | UC-17 - Agrupar ações                                                                   |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| **Função**                    | Permite o usuário adicionar ações em grupo                                              |
+| **Atores**                    | Usuário                                                                                |
+| **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
+| **Pós-condição**              | As ações do usuário são reorganizadas                                                   |
+| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                          |
+|                               | 2. O sistema exibe a lista de ações do usuário.                                        |
+|                               | 3. O usuário seleciona a seção de grupos na carteira.                                  |
+|                               | 4. O usuário acessa um de seus grupos.                                                 |
+|                               | 5. O usuário seleciona a opção de adicionar ações ao grupo.                            |
+|                               | 6. O sistema retorna a lista de ações do usuário com uma caixa de checagem ao lado do nome de cada uma, permitindo selecionar quais irão fazer parte do grupo. |
+|                               | 7. O usuário seleciona quais ações ele quer que façam parte do grupo.                  |
+| **Fluxo Secundário [FS001]**  | 1. Sistema identifica que o usuário não possui nenhuma ação.                           |
+|                               | 2. Sistema informa que a carteira está vazia.                                          |
+
+## UC-18 - Criar grupo de ações
+
+| **Identificação**             | UC-18 - Criar grupo de ações                                                           |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| **Função**                    | Permite o usuário criar grupos para agrupar suas ações                                  |
+| **Atores**                    | Usuário                                                                                |
+| **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
+| **Pós-condição**              | As ações do usuário são reorganizadas                                                   |
+| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                          |
+|                               | 2. O sistema exibe a lista de ações do usuário.                                        |
+|                               | 3. O usuário seleciona a seção de grupos na carteira.                                  |
+|                               | 4. O usuário seleciona a opção de criar um novo grupo de ações.                        |
+|                               | 5. O sistema pede ao usuário para informar o nome do novo grupo a ser criado.          |
+|                               | 6. O usuário define o nome do grupo.                                                   |
+|                               | 7. O sistema retorna a lista de ações do usuário com uma caixa de checagem ao lado do nome de cada uma, permitindo selecionar quais irão fazer parte do grupo. |
+|                               | 8. O usuário seleciona quais ações ele quer que façam parte do grupo.                  |
+| **Fluxo Secundário [FS001]**  | 1. O usuário tenta criar um grupo com um nome que já está em uso.                      |
+|                               | 2. Sistema informa que já existe um grupo com este nome e pede para o usuário escolher outro nome. |
+| **Fluxo Secundário [FS002]**  | 1. O usuário tenta criar um grupo com nome vazio.                                      |
+|                               | 2. Sistema informa que o nome é inválido.                                              |
+
+## UC-19 - Comprar ações fracionadas/lote automaticamente
+
+| **Identificação**             | UC-19 - Comprar ações fracionadas/lote automaticamente                                  |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| **Função**                    | Permite o usuário comprar ações em lote ou fracionadas de forma automática              |
+| **Atores**                    | Usuário                                                                                |
+| **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
+| **Pós-condição**              | Usuário adquire novas ações de acordo com sua escolha                                   |
+| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                          |
+|                               | 2. O sistema exibe a lista de ações do usuário.                                        |
+|                               | 3. O usuário seleciona a ação desejada.                                                |
+|                               | 4. O sistema disponibiliza a opção de comprar esta ação em lote ou de forma fracionada. |
+|                               | 5. O usuário seleciona a opção que deseja.                                             |
+|                               | 6. O sistema solicita que o usuário informe a quantidade a ser comprada, a data em que será comprada, e quantas vezes essa compra irá ocorrer. |
+|                               | 7. O usuário informa suas preferências e confirma a compra.                            |
+| **Fluxo Secundário [FS001]**  | 1. Sistema identifica que na data de compra definida o usuário não possui o valor da ação. |
+|                               | 2. Sistema cancela a compra automática e informa o usuário que não foi concluída.      |
+| **Fluxo Secundário [FS002]**  | 1. Sistema identifica que o usuário digitou um campo incorretamente.                   |
+|                               | 2. Sistema informa que o valor digitado é inválido.                                    |
+
+## UC-20 - Vender ações fracionadas/lote automaticamente
+
+| **Identificação**             | UC-20 - Vender ações fracionadas/lote automaticamente                                  |
+| ----------------------------- | -------------------------------------------------------------------------------------- |
+| **Função**                    | Permite o usuário vender ações em lote ou fracionadas de forma automática              |
+| **Atores**                    | Usuário                                                                                |
+| **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
+| **Pós-condição**              | Usuário adquire novas ações de acordo com sua escolha                                   |
+| **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                          |
+|                               | 2. O sistema exibe a lista de ações do usuário.                                        |
+|                               | 3. O usuário seleciona a ação desejada.                                                |
+|                               | 4. O sistema disponibiliza a opção de vender esta ação em lote ou de forma fracionada. |
+|                               | 5. O usuário seleciona a opção que deseja.                                             |
+|                               | 6. O sistema solicita que o usuário informe a quantidade a ser vendida, a data em que será vendida, e quantas vezes essa venda irá ocorrer. |
+|                               | 7. O usuário informa suas preferências e confirma a venda.                            |
+| **Fluxo Secundário [FS001]**  | 1. Sistema identifica que o usuário digitou um campo incorretamente.                   |
+|                               | 2. Sistema informa que o valor digitado é inválido.                                    |
+
 ## UC-21 - Visualizar Ação
 **Identificação** | UC-21 - Visualizar Ação
 -- | --
