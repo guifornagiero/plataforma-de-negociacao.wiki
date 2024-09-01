@@ -71,29 +71,29 @@
 | **Fluxo Principal**   | 1. Usuário escolhe algum fundo/ação para criar e enviar uma ordem de compra.<br> 2. Sistema analisa a OC e registra ela na plataforma. [FS001]<br> 3. Usuário agora possui uma OC registrada, entrando na fila junto de outras OC's do ativo escolhido.<br> 4. Sistema emite sinal quando OC for executado de acordo com o valor e quantidade escolhida. |
 | **Fluxo Secundário [FS001]** | 1. Sistema recusa ordem de compra (mercado fechado ou data incorreta).<br> 2. Sistema notifica usuário que OC foi recusada.<br> 3. Usuário pode alterar essa OC (vai para UC-09) ou cancelar (vai para UC-10). |
 
-## UC-08 Enviar OC com Gatilho
-Identificação | UC-08 Enviar OC com Gatilho
+## UC-08 - Enviar OC com Gatilho
+**Identificação** | UC-08 Enviar OC com Gatilho
 -- | --
-Objetivo | Permitir que o usuário envie uma ordem de compra de ações que será executada automaticamente quando o preço de uma determinada ação atingir um valor específico previamente definido pelo usuário.
-Ator(es) | - Usuário (Investidor) - Sistema de Cotações (API da B3)
-Pré-condições | - O usuário deve estar autenticado no sistema. - O cadastro do usuário deve ter sido previamente liberado após a conferência da documentação. - O usuário deve ter saldo disponível para a compra. - A ação desejada deve estar disponível para negociação no sistema.
-Pós-condições | - A ordem de compra com gatilho será registrada no sistema e ficará aguardando a condição definida pelo usuário. - O usuário poderá visualizar a ordem em sua carteira e no histórico de ordens. - O sistema deve monitorar continuamente a cotação da ação para verificar se a condição do gatilho foi atingida.
+**Função** | Permitir que o usuário envie uma ordem de compra de ações que será executada automaticamente quando o preço de uma determinada ação atingir um valor específico previamente definido pelo usuário.
+**Atores** | - Usuário (Investidor) - Sistema de Cotações (API da B3)
+**Pré-condição** | - O usuário deve estar autenticado no sistema. - O cadastro do usuário deve ter sido previamente liberado após a conferência da documentação. - O usuário deve ter saldo disponível para a compra. - A ação desejada deve estar disponível para negociação no sistema.
+**Pós-condição** | - A ordem de compra com gatilho será registrada no sistema e ficará aguardando a condição definida pelo usuário. - O usuário poderá visualizar a ordem em sua carteira e no histórico de ordens. - O sistema deve monitorar continuamente a cotação da ação para verificar se a condição do gatilho foi atingida.
 Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de enviar uma ordem de compra com gatilho.<br> 2. O sistema apresenta ao usuário um formulário para a criação da ordem de compra, incluindo a seleção da ação, quantidade desejada, e o valor do gatilho. <br> 3. O usuário preenche as informações necessárias, como: - Ação que deseja comprar. - Quantidade de ações. - Preço-alvo para o gatilho. <br> 4. O sistema verifica se o usuário possui saldo suficiente para realizar a compra no preço-alvo definido. <br> 5. O usuário confirma os dados da ordem de compra.<br> 6. O sistema registra a ordem de compra com gatilho e envia uma confirmação ao usuário.<br> 7. A ordem de compra fica armazenada no sistema, aguardando a condição do gatilho ser atingida.<br> 8. O Sistema de Cotações monitora as cotações da ação em tempo real através da API da B3.<br> 9. Quando o preço da ação atinge o valor do gatilho, o sistema automaticamente envia a ordem de compra para o mercado.<br> 10. O usuário recebe uma notificação confirmando que a ordem foi executada, ou que o preço-alvo foi atingido, mas a ordem não foi executada devido a condições de mercado (como falta de liquidez).
-Fluxo Secundario | FA1 - Condição do Gatilho não é Atingida:- Se o preço da ação não atingir o valor do gatilho até o fim do dia de negociação, o sistema mantém a ordem ativa ou cancela a ordem conforme configuração escolhida pelo usuário (ordem do dia ou ordem válida até cancelamento). <br> FA2 - Saldo Insuficiente:- Se o sistema verificar que o usuário não possui saldo suficiente, ele informa o usuário e o fluxo principal é interrompido.
-Fluxo Secundario | - E1: Se houver uma falha na comunicação com a API da B3 durante o monitoramento da ação, o sistema deve tentar novamente e notificar o usuário em caso de persistência do erro. <br> - E2: Se a ação for suspensa pela B3 ou houver algum impedimento para negociação, o sistema deve cancelar a ordem de compra e notificar o usuário.
+Fluxo Secundario [FS001] | FA1 - Condição do Gatilho não é Atingida:- Se o preço da ação não atingir o valor do gatilho até o fim do dia de negociação, o sistema mantém a ordem ativa ou cancela a ordem conforme configuração escolhida pelo usuário (ordem do dia ou ordem válida até cancelamento). <br> FA2 - Saldo Insuficiente:- Se o sistema verificar que o usuário não possui saldo suficiente, ele informa o usuário e o fluxo principal é interrompido.
+**Fluxo Secundario [FS002]** | - E1: Se houver uma falha na comunicação com a API da B3 durante o monitoramento da ação, o sistema deve tentar novamente e notificar o usuário em caso de persistência do erro. <br> - E2: Se a ação for suspensa pela B3 ou houver algum impedimento para negociação, o sistema deve cancelar a ordem de compra e notificar o usuário.
 
-## Consultar Ordem de Compra
-Identificação | Consultar Ordem de Compra
+## UC-08 - Consultar Ordem de Compra
+**Identificação** | Consultar Ordem de Compra
 -- | --
-Objetivo | Permitir que o usuário consulte o status e os detalhes de suas ordens de compra de ações no sistema.
-Ator(es) | - Usuário (Investidor)
-Pré-condições | - O usuário deve estar autenticado no sistema.
-Pós-condições | - O usuário visualiza o status atualizado das ordens de compra, bem como os detalhes associados a cada ordem.
-Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de consultar ordens de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que o usuário enviou, incluindo informações básicas como ação, quantidade, preço e status da ordem. <br>3. O usuário pode clicar em uma ordem específica para visualizar mais detalhes. <br>4. O sistema apresenta os detalhes completos da ordem, como data de envio, tipo de ordem (a mercado, limitada, com gatilho), e o histórico de status da ordem.<br>5. O usuário verifica as informações e pode fechar a visualização ou retornar à lista de ordens.
-Fluxos Alternativos | FA1 - Nenhuma Ordem de Compra Encontrada:- Se o usuário não tiver enviado nenhuma ordem de compra, o sistema informa que não há ordens disponíveis para consulta.
-Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a consulta, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Função** | Permitir que o usuário consulte o status e os detalhes de suas ordens de compra de ações no sistema.
+**Atores** | - Usuário (Investidor)
+**Pré-condição** | - O usuário deve estar autenticado no sistema.
+**Pós-condição** | - O usuário visualiza o status atualizado das ordens de compra, bem como os detalhes associados a cada ordem.
+**Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção de consultar ordens de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que o usuário enviou, incluindo informações básicas como ação, quantidade, preço e status da ordem. <br>3. O usuário pode clicar em uma ordem específica para visualizar mais detalhes. <br>4. O sistema apresenta os detalhes completos da ordem, como data de envio, tipo de ordem (a mercado, limitada, com gatilho), e o histórico de status da ordem.<br>5. O usuário verifica as informações e pode fechar a visualização ou retornar à lista de ordens.
+**Fluxo Alternativo[FS001]** | FA1 - Nenhuma Ordem de Compra Encontrada:- Se o usuário não tiver enviado nenhuma ordem de compra, o sistema informa que não há ordens disponíveis para consulta.
+**Fluxo Alternativo[FS002]** | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a consulta, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
-## Modificar Ordem de Compra
+## UC-09 - Modificar Ordem de Compra
 Identificação | Modificar Ordem de Compra
 -- | --
 Objetivo | Permitir que o usuário modifique uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
@@ -104,7 +104,7 @@ Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opç�
 Fluxos Alternativos | FA1 - Ordem Não Pode ser Modificada:- Se o usuário tentar modificar uma ordem que já foi executada ou que está em um status que não permite modificações, o sistema informa que a alteração não é permitida.<br>FA2 - Modificação Rejeitada:- Se as novas informações fornecidas pelo usuário não forem válidas (por exemplo, preço fora do limite permitido), o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.
 Exceções | E1 - Erro de Comunicação com a Base de Dados:<br>- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de modificação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
-## Cancelar Ordem de Compra
+## UC-10 - Cancelar Ordem de Compra
 Identificação | Cancelar Ordem de Compra
 -- | --
 Objetivo | Permitir que o usuário cancele uma ordem de compra de ações que já foi enviada, mas ainda não foi executada.
@@ -112,8 +112,8 @@ Ator(es) | - Usuário (Investidor)
 Pré-condições | - O usuário deve estar autenticado no sistema. - A ordem de compra deve estar em um status que permita cancelamento (por exemplo, pendente ou em espera).
 Pós-condições | - A ordem de compra é cancelada e não será mais executada.<br> - O status da ordem é atualizado para "Cancelada" no sistema.
 Fluxo Principal | 1. O caso de uso se inicia quando o usuário seleciona a opção de cancelar uma ordem de compra no sistema.<br>2. O sistema exibe uma lista de todas as ordens de compra que podem ser canceladas.<br>3. O usuário seleciona a ordem de compra que deseja cancelar.<br>4. O sistema exibe os detalhes da ordem selecionada e solicita a confirmação do cancelamento.<br>5. O usuário confirma o cancelamento da ordem.<br>6. O sistema valida a solicitação e, se estiver correta, cancela a ordem de compra.<br>7. O sistema atualiza o status da ordem para "Cancelada" e informa ao usuário que o cancelamento foi realizado com sucesso.
-Fluxos Alternativos | FA1 - Ordem Não Pode ser Cancelada:- Se o usuário tentar cancelar uma ordem que já foi executada ou que está em um status que não permite cancelamento, o sistema informa que o cancelamento não é permitido.
-Exceções | E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de cancelamento, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+Fluxo Secundário [FS001]| FA1 - Ordem Não Pode ser Cancelada:- Se o usuário tentar cancelar uma ordem que já foi executada ou que está em um status que não permite cancelamento, o sistema informa que o cancelamento não é permitido.
+Fluxo Secundário [FS002]| E1 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a tentativa de cancelamento, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-11 - Enviar ordem de venda (OV)
 
