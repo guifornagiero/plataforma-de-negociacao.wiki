@@ -236,7 +236,7 @@
 | **Função**                    | Permite o usuário vender ações em lote ou fracionadas de forma automática              |
 | **Atores**                    | Usuário                                                                                |
 | **Pré-condição**              | O usuário deve estar autenticado no sistema                                             |
-| **Pós-condição**              | Usuário adquire novas ações de acordo com sua escolha                                   |
+| **Pós-condição**              | Usuário vende ações de acordo com sua escolha                                   |
 | **Fluxo Principal**           | 1. O usuário seleciona a opção de acessar a carteira de ações.                         <br>2. O sistema exibe a lista de ações do usuário.<br>3. O usuário seleciona a ação desejada.                                               <br>4. O sistema disponibiliza a opção de vender esta ação em lote ou de forma fracionada.<br>5. O usuário seleciona a opção que deseja.<br>6. O sistema solicita que o usuário informe a quantidade a ser vendida, a data em que será vendida, e quantas vezes essa venda irá ocorrer.<br>7. O usuário informa suas preferências e confirma a venda.                            |
 | **Fluxo Secundário [FS001]**  | 1. Sistema identifica que o usuário digitou um campo incorretamente.                 <br>2. Sistema informa que o valor digitado é inválido.                                    |
 
