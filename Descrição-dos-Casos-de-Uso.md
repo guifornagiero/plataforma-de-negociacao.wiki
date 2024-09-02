@@ -62,7 +62,7 @@
 | **Atores**                   | Usuário                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Pré-condição**             | Usuário estar cadastrado e logado na plataforma                                                                                                                                                                                                                                                                                                                                                               |
 | **Pós-condição**             | Usuário alterará seu perfil de acordo com o dado cadastral modificado                                                                                                                                                                                                                                                                                                                                         |
-| **Fluxo Principal**          | 1. Usuário acessa área de dados cadastrais em seu perfil.<br> 2. Usuário seleciona para editar os dados.<br> 3. Sistema abre o formulário de cadastro com as opções que podem ser alteradas.<br> 4. Usuário faz a alteração dos dados desejados. [FS001]<br> 5. Usuário insere sua senha e confirma. [F002]<br> 6. Sistema faz a modificação dos dados selecionados e manda um email confirmando a alteração. |
+| **Fluxo Principal**          | 1. Usuário acessa área de dados cadastrais em seu perfil.<br> 2. Usuário seleciona para editar os dados.<br> 3. Sistema abre o formulário de cadastro com as opções que podem ser alteradas.<br> 4. Usuário faz a alteração dos dados desejados. [FS001]<br> 5. Usuário insere sua senha e confirma. [FS002]<br> 6. Sistema faz a modificação dos dados selecionados e manda um email confirmando a alteração. |
 | **Fluxo Secundário [FS001]** | 1. Usuário insere um dado cadastral inválido ou deixa campo em branco.<br> 2. Sistema sinaliza que o campo está preenchido incorretamente ou foi deixado em branco.<br> 3. Usuário preenche novamente os dados e retorna para o passo 4 no fluxo principal.                                                                                                                                                   |
 | **Fluxo Secundário [FS002]** | 1. Usuário insere a senha errada.<br> 2. Sistema notifica que a senha está incorreta, e pede para o usuário digitar novamente.<br> 3. Caso a senha esteja correta, usuário retorna para o passo 5 do fluxo principal.                                                                                                                                                                                         |
 
@@ -248,8 +248,8 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve possuir uma carteira de ações com ao menos uma ação.
 **Pós-condição** | - As informações detalhadas sobre a ação selecionada são exibidas para o usuário.
 **Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário seleciona uma ação específica dentro da sua carteira para visualizar detalhes. <br>3. O sistema recupera e exibe as informações detalhadas sobre a ação, incluindo o valor atual, histórico de preço, variações do dia, volume de negociação, permitir realizar ordens de compra e ordens de venda e outras métricas relevantes.
-**Fluxo Secundário** | FS001 - Ação Não Encontrada:- Se a ação selecionada não puder ser encontrada ou houve algum erro na recuperação dos dados, o sistema exibe uma mensagem de erro e retorna à visualização da carteira.
-**Fluxo Secundário** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro na comunicação com a base de dados durante a recuperação das informações da ação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Fluxo Secundário** | Se a ação selecionada não puder ser encontrada ou houve algum erro na recuperação dos dados, o sistema exibe uma mensagem de erro e retorna à visualização da carteira.
+**Fluxo Secundário** | Se ocorrer um erro na comunicação com a base de dados durante a recuperação das informações da ação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-22 - Personalizar Visualização das Cotações
 **Identificação** | UC-22 - Personalizar Visualização das Cotações
@@ -259,8 +259,8 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve possuir uma carteira de ações.
 **Pós-condição** | - As preferências de visualização das cotações são salvas e aplicadas na visualização da carteira de ações.
 **Fluxo Principal** | 1. O caso de uso "Visualizar Carteira de Ações" é executado. <br>2. O usuário acessa a opção para personalizar a visualização das cotações das ações. <br>3. O sistema exibe as opções de personalização, como tipo de gráfico, ordem de exibição das ações, e informações detalhadas a serem mostradas (ex.: preço atual, variação percentual, volume de negociação, etc.). <br>4. O usuário seleciona suas preferências e confirma as alterações. <br>5. O sistema salva as preferências de visualização do usuário. <br>6. A visualização da carteira é atualizada conforme as preferências personalizadas.
-**Fluxo Secundário [FS001]** | FS001 - Preferências Inválidas:- Se as preferências selecionadas pelo usuário não forem válidas ou não puderem ser aplicadas (por exemplo, uma combinação de opções que o sistema não suporta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as opções.
-**Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar as preferências de visualização, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Fluxo Secundário [FS001]** | Se as preferências selecionadas pelo usuário não forem válidas ou não puderem ser aplicadas (por exemplo, uma combinação de opções que o sistema não suporta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as opções.
+**Fluxo Secundário [FS002]** | Se ocorrer um erro ao salvar as preferências de visualização, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-23 - Configurar Alerta de Cotação
 **Identificação** | UC-23 - Configurar Alerta de Cotação
@@ -270,8 +270,8 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve estar visualizando os detalhes de uma ação específica.
 **Pós-condição** | - Um alerta de cotação é configurado e será enviado ao usuário quando a condição definida for atingida.
 **Fluxo Principal** | 1. O caso de uso "Visualizar Ação" é executado. <br>2. O usuário seleciona a opção para configurar um alerta de cotação para a ação visualizada. <br>3. O sistema exibe um formulário onde o usuário pode definir os parâmetros do alerta, como o preço-alvo, variação percentual, ou outro critério relevante. <br>4. O usuário escolhe o método de notificação (e-mail ou SMS) e confirma a configuração do alerta. <br>5. O sistema salva o alerta e informa o usuário de que a configuração foi concluída com sucesso.
-**Fluxo Secundário [FS001]** | FS001 - Algum parametro não preenchido:- Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
-**Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao salvar o alerta de cotação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Fluxo Secundário [FS001]** | Se o usuário não completar o formulário, o sistema exibe uma mensagem informando e não permite criar o alerta.
+**Fluxo Secundário [FS002]** | Se ocorrer um erro ao salvar o alerta de cotação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 ## UC-24 - Simular Opção de Negócio
 **Identificação** | UC-24 - Simular Opção de Negócio
@@ -281,8 +281,8 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema.
 **Pós-condição** | - O usuário obtém uma visão hipotética dos resultados da transação simulada, podendo tomar decisões mais informadas sobre a operação real.
 **Fluxo Principal** | 1. O caso de uso se inicia quando o usuário seleciona a opção para simular uma operação de compra ou venda de ações no sistema. <br>2. O sistema exibe um formulário onde o usuário pode definir os parâmetros da simulação, como a quantidade de ações, o preço desejado, e o tipo de operação (compra ou venda). <br>3. O usuário preenche as informações necessárias e inicia a simulação. <br>4. O sistema processa a simulação e exibe os resultados, incluindo o impacto potencial no saldo do usuário, os custos associados (como taxas de corretagem), e a posição da carteira após a transação. <br>5. O usuário analisa os resultados da simulação e decide se deseja realizar a operação real com base nas informações obtidas.
-**Fluxo Secundário [FS001]** | FS001 - Parâmetros Inválidos:- Se os parâmetros fornecidos pelo usuário não forem válidos ou não puderem ser simulados (por exemplo, quantidade de ações superior à disponível na conta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as informações.
-**Fluxo Secundário [FS002]** | FS002 - Erro de Comunicação com a Base de Dados:- Se ocorrer um erro ao processar a simulação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Fluxo Secundário [FS001]** | Se os parâmetros fornecidos pelo usuário não forem válidos ou não puderem ser simulados (por exemplo, quantidade de ações superior à disponível na conta), o sistema exibe uma mensagem de erro e solicita que o usuário ajuste as informações.
+**Fluxo Secundário [FS002]** | Se ocorrer um erro ao processar a simulação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 
 ## UC-25 - Alertar sobre o Mercado Fracionário
@@ -293,8 +293,8 @@
 **Pré-condição** | - O usuário deve estar autenticado no sistema. - O usuário deve estar realizando uma operação de compra ou venda de ações.
 **Pós-condição** | - O usuário é informado sobre a negociação no mercado fracionário e pode revisar ou confirmar a operação.
 **Fluxo Principal** | 1. O usuário inicia uma operação de compra ou venda de ações no sistema. <br>2. O sistema verifica se a quantidade de ações envolvidas na transação corresponde ao mercado fracionário (quantidade inferior a 100 ações). <br>3. Se a transação for identificada como fracionária, o sistema exibe uma notificação alertando o usuário sobre as características do mercado fracionário, como menor liquidez e maior volatilidade. <br>4. O usuário revisa o alerta e decide se deseja continuar com a transação ou ajustar a quantidade de ações para evitar o mercado fracionário. <br>5. O sistema prossegue com a operação conforme a decisão do usuário.
-**Fluxo Secundário [FS001]** | FS001 - Quantidade Ajustada para Lote Padrão:- Se o usuário ajustar a quantidade de ações para um lote padrão (múltiplo de 100), o sistema prossegue com a operação sem exibir o alerta.
-**Fluxo Secundário [FS002]** | FS002 - Erro na Verificação da Quantidade:- Se ocorrer um erro ao verificar a quantidade de ações durante a operação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
+**Fluxo Secundário [FS001]** | Se o usuário ajustar a quantidade de ações para um lote padrão (múltiplo de 100), o sistema prossegue com a operação sem exibir o alerta.
+**Fluxo Secundário [FS002]** | Se ocorrer um erro ao verificar a quantidade de ações durante a operação, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente mais tarde.
 
 
 
