@@ -1,7 +1,8 @@
 ![sequencia drawio](https://github.com/user-attachments/assets/62979663-1aee-4662-997a-2b471354a08a)
 
 ## UC-15 - Cancelar OV
-![image](https://github.com/user-attachments/assets/7c5a2218-2e12-42e1-bdd9-47314dcefbf8)
+![image](https://github.com/user-attachments/assets/667dc54e-4941-49f1-8cff-d4f129d55efd)
+
 
 
 ## UC-21 - Visualizar Ação/Ativo
