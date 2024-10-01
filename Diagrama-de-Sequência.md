@@ -1,15 +1,13 @@
 ![sequencia drawio](https://github.com/user-attachments/assets/62979663-1aee-4662-997a-2b471354a08a)
 
-# UC-03 - Logar na plataforma
+## UC-03 - Logar na plataforma
 ![image](https://github.com/user-attachments/assets/d5a38af6-5341-4af1-8bf5-a83771e2c554)
 
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/f8d50285-bb4d-4234-8db9-ceafa13098f8)
 
-# UC-16 - Visualizar carteira
+## UC-16 - Visualizar carteira
 ![image](https://github.com/user-attachments/assets/1fdeda43-2626-47e0-8bb2-fc096548b87c)
 
-
 ## UC-21 - Visualizar Ação/Ativo
-
 <img width="484" alt="Screenshot 2024-09-30 at 8 09 49 PM" src="https://github.com/user-attachments/assets/9c3af1eb-fe3a-4477-b7e1-23a47569ec12">
