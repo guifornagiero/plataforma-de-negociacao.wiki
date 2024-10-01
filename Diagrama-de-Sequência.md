@@ -3,6 +3,9 @@
 ## UC-03 - Logar na plataforma
 ![image](https://github.com/user-attachments/assets/d5a38af6-5341-4af1-8bf5-a83771e2c554)
 
+## UC-04 - Recuperar senha por e-mail
+![image](https://github.com/user-attachments/assets/d059fa00-4162-4784-9771-8ae455be6288)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/f8d50285-bb4d-4234-8db9-ceafa13098f8)
 
