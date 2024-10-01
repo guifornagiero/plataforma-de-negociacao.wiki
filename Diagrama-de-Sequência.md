@@ -6,6 +6,9 @@
 ## UC-04 - Recuperar senha por e-mail
 ![image](https://github.com/user-attachments/assets/d059fa00-4162-4784-9771-8ae455be6288)
 
+## UC-05 - Alterar senha
+![image](https://github.com/user-attachments/assets/32da18f9-388f-48be-a4be-5a4040c093b1)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/f8d50285-bb4d-4234-8db9-ceafa13098f8)
 
