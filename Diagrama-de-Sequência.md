@@ -1,5 +1,8 @@
 ![sequencia drawio](https://github.com/user-attachments/assets/62979663-1aee-4662-997a-2b471354a08a)
 
+# UC-03 - Logar na plataforma
+![image](https://github.com/user-attachments/assets/d5a38af6-5341-4af1-8bf5-a83771e2c554)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/f8d50285-bb4d-4234-8db9-ceafa13098f8)
 
