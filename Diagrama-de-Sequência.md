@@ -13,7 +13,7 @@
 ![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
 
 ## UC-16 - Visualizar carteira
-![image](https://github.com/user-attachments/assets/1fdeda43-2626-47e0-8bb2-fc096548b87c)
+![image](https://github.com/user-attachments/assets/6d5eeed3-dc02-4a52-a64c-2bc14ebc7164)
 
 ## UC-21 - Visualizar Ação/Ativo
 <img width="484" alt="Screenshot 2024-09-30 at 8 09 49 PM" src="https://github.com/user-attachments/assets/9c3af1eb-fe3a-4477-b7e1-23a47569ec12">
