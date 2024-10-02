@@ -12,6 +12,9 @@
 ## UC-06 - Alterar dados cadastrais
 ![image](https://github.com/user-attachments/assets/e34a9065-51a8-4136-b6f9-83d9fe3d51c4)
 
+## UC-07 - Enviar ordem de compra (OC)
+![image](https://github.com/user-attachments/assets/48b92cf4-9fb2-4c0d-87c4-dfb909324cf1)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
 
