@@ -24,5 +24,5 @@
 ## UC-22 - Personalizar Visualização das Cotações
 ![Untitled Diagram-Page-2 (1)](https://github.com/user-attachments/assets/4c7d8103-a033-4a25-a542-c2c08c0c69ff)
 
-
-
+## UC-23 - Configurar Alerta de Cotação
+<img width="814" alt="Screenshot 2024-10-02 at 7 32 44 PM" src="https://github.com/user-attachments/assets/3a88797a-1bb9-4385-b790-447e650213a6">
