@@ -10,7 +10,7 @@
 ![image](https://github.com/user-attachments/assets/32da18f9-388f-48be-a4be-5a4040c093b1)
 
 ## UC-15 - Cancelar OV
-![image](https://github.com/user-attachments/assets/f8d50285-bb4d-4234-8db9-ceafa13098f8)
+![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
 
 ## UC-16 - Visualizar carteira
 ![image](https://github.com/user-attachments/assets/1fdeda43-2626-47e0-8bb2-fc096548b87c)
