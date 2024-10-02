@@ -9,6 +9,9 @@
 ## UC-05 - Alterar senha
 ![image](https://github.com/user-attachments/assets/32da18f9-388f-48be-a4be-5a4040c093b1)
 
+## UC-06 - Alterar dados cadastrais
+![image](https://github.com/user-attachments/assets/e34a9065-51a8-4136-b6f9-83d9fe3d51c4)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
 
