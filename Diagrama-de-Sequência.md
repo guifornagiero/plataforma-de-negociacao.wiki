@@ -21,7 +21,7 @@
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
 
-## UC-16 - Visualizar carteira / UC-17 Agrupar ações / UC-18 Criar grupo de ações
+## UC-16 - Visualizar carteira / UC-17 - Agrupar ações / UC-18 - Criar grupo de ações
 ![image](https://github.com/user-attachments/assets/f4334fd6-8942-4d16-960a-949d9fcecea6)
 
 ## UC-21 - Visualizar Ação/Ativo
