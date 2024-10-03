@@ -34,7 +34,6 @@
 <img width="814" alt="Screenshot 2024-10-02 at 7 32 44 PM" src="https://github.com/user-attachments/assets/3a88797a-1bb9-4385-b790-447e650213a6">
 
 ## UC-24 - Simular Opção de Negócio
-<img width="1050" alt="Screenshot 2024-10-03 at 7 22 16 PM" src="https://github.com/user-attachments/assets/fdd71265-87a6-4407-9ae7-f42cba1fd215">
-
+<img width="1027" alt="Screenshot 2024-10-03 at 7 24 20 PM" src="https://github.com/user-attachments/assets/29990fda-c2a1-4c28-8755-184ecf7f1971">
 
 
