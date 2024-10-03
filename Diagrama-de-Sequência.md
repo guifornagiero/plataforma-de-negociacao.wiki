@@ -19,7 +19,7 @@
 ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/e25b6e81-8880-45c6-8c71-2875b02d4351)
 
 ## UC-15 - Cancelar OV
-![image](https://github.com/user-attachments/assets/1480702d-6fe6-4c05-a932-765a775fb0cb)
+![image](https://github.com/user-attachments/assets/5191fa05-0827-4761-a375-da0056d20f89)
 
 ## UC-16 - Visualizar carteira / UC-17 - Agrupar ações / UC-18 - Criar grupo de ações
 ![image](https://github.com/user-attachments/assets/f4334fd6-8942-4d16-960a-949d9fcecea6)
