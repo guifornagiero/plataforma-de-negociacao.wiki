@@ -36,4 +36,9 @@
 ## UC-24 - Simular Opção de Negócio
 <img width="1027" alt="Screenshot 2024-10-03 at 7 24 20 PM" src="https://github.com/user-attachments/assets/29990fda-c2a1-4c28-8755-184ecf7f1971">
 
+## UC-26 - Consultar Ordem de Compra
+<img width="867" alt="Screenshot 2024-10-03 at 7 31 50 PM" src="https://github.com/user-attachments/assets/b49adfa5-c84a-4316-a04a-f5c7154be985">
+
+
+
 
