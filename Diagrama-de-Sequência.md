@@ -24,6 +24,12 @@
 ## UC-16 - Visualizar carteira / UC-17 - Agrupar ações / UC-18 - Criar grupo de ações
 ![image](https://github.com/user-attachments/assets/f4334fd6-8942-4d16-960a-949d9fcecea6)
 
+## UC-19 - Comprar ações fracionadas/lote automaticamente
+![image](https://github.com/user-attachments/assets/14dc0547-f675-4691-a7ca-9f962e16aef5)
+
+## UC-20 - Vender ações fracionadas/lote automaticamente
+![image](https://github.com/user-attachments/assets/22f06ec9-73e5-42b4-a027-b47ef9e69e8a)
+
 ## UC-21 - Visualizar Ação/Ativo
 <img width="484" alt="Screenshot 2024-09-30 at 8 09 49 PM" src="https://github.com/user-attachments/assets/9c3af1eb-fe3a-4477-b7e1-23a47569ec12">
 
