@@ -26,6 +26,9 @@
 ## UC-10 - Cancelar Ordem de Compra
 ![caso10](https://github.com/user-attachments/assets/da5341dc-93a9-46a7-96db-35ef33222b44)
 
+## UC-11 - Enviar ordem de venda (OV)
+![caso11](https://github.com/user-attachments/assets/58cdd2b4-7af8-4749-a1a7-b25959ef7577)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/5191fa05-0827-4761-a375-da0056d20f89)
 
