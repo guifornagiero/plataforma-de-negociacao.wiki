@@ -32,6 +32,9 @@
 ## UC-12 - Enviar ordem de venda com gatilho (OV com Gatilho)
 ![caso12](https://github.com/user-attachments/assets/ce4c5d09-b031-46e5-a1d7-784d3721d797)
 
+## UC-13 - Consultar Ordem de Venda (OV)
+![caso13](https://github.com/user-attachments/assets/d0c8a39d-8ee1-4e0c-b5ec-338db5932ca5)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/5191fa05-0827-4761-a375-da0056d20f89)
 
