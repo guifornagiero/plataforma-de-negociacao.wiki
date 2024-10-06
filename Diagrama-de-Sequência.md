@@ -1,3 +1,5 @@
+
+## UC-01 - Realizar cadastro de usuário e UC-02 - Aprovar solicitação de cadastro (Unificados)
 ![sequencia drawio](https://github.com/user-attachments/assets/62979663-1aee-4662-997a-2b471354a08a)
 
 ## UC-03 - Logar na plataforma
