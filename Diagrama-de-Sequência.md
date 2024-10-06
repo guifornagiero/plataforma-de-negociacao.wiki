@@ -20,6 +20,9 @@
 ## UC-08 - Enviar OC com gatilho
 ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/e25b6e81-8880-45c6-8c71-2875b02d4351)
 
+## UC-09 - Modificar Ordem de Compra
+![caso9](https://github.com/user-attachments/assets/56ff4835-ef02-4cbd-bd1a-cb44ac398609)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/5191fa05-0827-4761-a375-da0056d20f89)
 
