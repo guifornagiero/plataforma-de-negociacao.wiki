@@ -23,7 +23,7 @@
 ## UC-09 - Modificar Ordem de Compra
 ![caso9](https://github.com/user-attachments/assets/56ff4835-ef02-4cbd-bd1a-cb44ac398609)
 
-##UC-10 - Cancelar Ordem de Compra
+## UC-10 - Cancelar Ordem de Compra
 ![caso10](https://github.com/user-attachments/assets/da5341dc-93a9-46a7-96db-35ef33222b44)
 
 ## UC-15 - Cancelar OV
