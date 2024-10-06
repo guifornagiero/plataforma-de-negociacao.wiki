@@ -35,6 +35,9 @@
 ## UC-13 - Consultar Ordem de Venda (OV)
 ![caso13](https://github.com/user-attachments/assets/d0c8a39d-8ee1-4e0c-b5ec-338db5932ca5)
 
+## UC-14 - Modificar Ordem de Venda (OV)
+![caso14](https://github.com/user-attachments/assets/964a17e1-f867-427e-8608-944b02b9921f)
+
 ## UC-15 - Cancelar OV
 ![image](https://github.com/user-attachments/assets/5191fa05-0827-4761-a375-da0056d20f89)
 
