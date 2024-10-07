@@ -5,5 +5,4 @@
 ![DiagramaClassesAlterado-Page-2 (1)](https://github.com/user-attachments/assets/798bae85-7c3a-4783-b350-9da512e19bc3)
 
 ## Ordem de Venda e Ordem de Venda com Gatilho
-![DiagramaClassesAlterado (1)-Page-3](https://github.com/user-attachments/assets/dd6b9fd1-d57f-4434-9360-0067560544a0)
-
+![DiagramaClassesAlterado (1)-Page-3 (1)](https://github.com/user-attachments/assets/a927d8cf-b4a3-4fb2-bb2c-78950265e5ac)
