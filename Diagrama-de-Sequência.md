@@ -17,7 +17,7 @@
 ## UC-07 - Enviar ordem de compra (OC)
 ![image](https://github.com/user-attachments/assets/48b92cf4-9fb2-4c0d-87c4-dfb909324cf1)
 
-## UC-08 - Enviar OC com gatilho
+## UC-08 - Enviar OC com gatilho e UC-25
 ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/e25b6e81-8880-45c6-8c71-2875b02d4351)
 
 ## UC-09 - Modificar Ordem de Compra
