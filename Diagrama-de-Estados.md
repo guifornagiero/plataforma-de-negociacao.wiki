@@ -1,3 +1,3 @@
 ## Trocar senha
 
-![Diagrama sem nome drawio](https://github.com/user-attachments/assets/843ff4bd-154d-4409-aaf3-1837eee9cc1b)
+![Diagrama sem nome](https://github.com/user-attachments/assets/833619a4-add0-423a-9105-30401f866182)
