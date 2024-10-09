@@ -3,3 +3,6 @@
 
 ## Ordem
 ![DiagramaClassesAlterado (1)-Página-4](https://github.com/user-attachments/assets/ed646f6b-dcd6-4c94-922b-7a96d8abfd8a)
+
+## Ativo
+![image](https://github.com/user-attachments/assets/027af8d2-6370-4736-9a54-01b6aceb990e)
