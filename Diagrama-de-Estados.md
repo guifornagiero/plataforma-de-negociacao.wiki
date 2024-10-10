@@ -6,3 +6,6 @@
 
 ## Ativo
 ![image](https://github.com/user-attachments/assets/027af8d2-6370-4736-9a54-01b6aceb990e)
+
+## Transação
+![image](https://github.com/user-attachments/assets/f40002db-d419-4157-a774-32655f315e60)
