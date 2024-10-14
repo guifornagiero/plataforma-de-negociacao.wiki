@@ -9,3 +9,7 @@
 
 ## Transação
 ![image](https://github.com/user-attachments/assets/f40002db-d419-4157-a774-32655f315e60)
+
+## Carteira
+![Diagrama sem nome (1)](https://github.com/user-attachments/assets/231e79d2-8ae8-47ac-8715-afa7db70b676)
+
