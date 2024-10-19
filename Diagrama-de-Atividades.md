@@ -7,3 +7,5 @@
 ## Retirada
 ![image](https://github.com/user-attachments/assets/9a34a577-ce25-42de-9617-c4f881041cda)
 
+## Grupo de Ativo
+![grupos](https://github.com/user-attachments/assets/8b995182-7f41-4b61-a2f7-f5597e6cc0f4)
