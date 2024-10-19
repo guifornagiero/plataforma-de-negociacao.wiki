@@ -1,5 +1,7 @@
-## OC
+## Cadastro de usuário
+![image](https://github.com/user-attachments/assets/ce79370a-f30d-49b9-a1e0-57e553518a44)
 
+## OC
 ![Diagrama sem nome (2)](https://github.com/user-attachments/assets/e3d2764f-627a-4b65-bbf7-edc717e51885)
 
 ## Retirada
