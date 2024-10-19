@@ -1,1 +1,3 @@
-.
+## OC
+
+![Diagrama sem nome (2)](https://github.com/user-attachments/assets/e3d2764f-627a-4b65-bbf7-edc717e51885)
